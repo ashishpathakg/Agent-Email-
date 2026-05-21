@@ -1,0 +1,15 @@
+{
+  "name": "email-reply-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Auto-reply agent: Gmail + Slack context + Claude AI",
+  "main": "agent.js",
+  "scripts": {
+    "start": "node agent.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.0",
+    "@slack/web-api": "^7.0.0",
+    "googleapis": "^140.0.0"
+  }
+}
